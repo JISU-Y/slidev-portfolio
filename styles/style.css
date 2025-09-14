@@ -1,0 +1,180 @@
+/* styles/style.css */
+:root {
+  --primary-color: #1a1a1a;
+  --accent-color: #c4f082;
+  --gray-light: #f5f5f5;
+  --gray-medium: #e5e5e5;
+}
+
+body {
+  background: #ebebeb;
+  color: #000000;
+}
+
+.slidev-layout {
+  background: var(--gray-light);
+  font-family:
+    "Pretendard",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* 커스텀 레이아웃 클래스들 */
+.portfolio-header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  padding: 6px 16px;
+  border: 2px solid var(--primary-color);
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.date-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--primary-color);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.section-tag {
+  background: var(--accent-color);
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.profile-section {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-image {
+  width: 280px;
+  height: 350px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.skill-category h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.skill-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-category li {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.project-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--gray-medium);
+  margin-right: 20px;
+}
+
+.feature-list {
+  display: grid;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.feature-icon {
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+
+.problem-solution-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.problem-solution-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.problem-solution-card h4 {
+  background: var(--gray-medium);
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .profile-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .problem-solution-grid {
+    grid-template-columns: 1fr;
+  }
+}
